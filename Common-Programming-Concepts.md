@@ -82,7 +82,7 @@ let result_iterative = factorial_iterative(5);
 let result_recursive = factorial_recursive(5);
 ```
 
-## Anonymout functions
+## Anonymous functions
 Functions can be created with no name and not necessarily assigned to a variable.
 ```rust
 // Assign anonymous function to a variable
@@ -91,6 +91,30 @@ let sum = |x, y| { x + y };
 println(|x| { x + 1 }(sum(5 + 1)))
 ```
 
+## Classes
+Classes behaviour in Epilang is mostly inspired by Java, while the syntax is quite different. Only one constructor is allowed.
+```rust
+class MyClass {
+  let field1;
+  let field2;
+  
+  // Optional constructor
+  fn self(field1, field2) {
+    self.field1 = field1;
+    self.field2 = field2;
+  }
+  
+  fn set_field1(field1) {
+    self.field1 = field1
+  }
+
+  fn get_field1() {
+    self.field1
+  }
+
+  /* Other methods ... */
+}
+```
 
 
 
