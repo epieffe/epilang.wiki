@@ -13,11 +13,12 @@ x = 3
 ```
 
 ## Blocks
-A variable are only accessible in its scope. W can use blocks to create scopes:
+A variable is only accessible in its scope. We can use blocks to create scopes:
 ```rust
 let x = 3;
 let y = {
-  // previous x declaration is shadowed by the new one
+  // previous x declaration is
+  // shadowed by the new one
   let x = 4;
   x
 };
@@ -37,6 +38,7 @@ Strings are immutable
 ```rust
 let s1 = "Hello ";
 let s2 = "World!";
+// Create a new String concatenating s1 and s2
 let message = s1 + s2;
 ```
 
@@ -44,11 +46,14 @@ let message = s1 + s2;
 `List` is a built-in data type in Epilang.
 ```rust
 let l1 = [1, 2, 3, 4];
+// Append 5 on top of l1
 l1.push(5);
+// Remove and return value on top of l1
 let last_value = l1.pop();
+// retrieve number on elements in l1
 let length = l1.len();
 let l2 = [5, 6];
-// Create a new list that is the concatenation of l1 and l2
+// Create a new List concatenating l1 and l2
 let concat = l1 + l2
 ```
 
