@@ -113,7 +113,10 @@ class MyClass {
   }
 
   /* Other methods ... */
-}
+};
+
+let object = MyClass(1, 2);
+let f = object.get_field1();
 ```
 
 
