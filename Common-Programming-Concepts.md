@@ -57,5 +57,40 @@ let l2 = [5, 6];
 let concat = l1 + l2
 ```
 
+## Function declarations
+Declaring a function is a shortcut for creating a `Function` value and assigning it to a variable. Functions can be called recursively.
+```rust
+/// Computes the product of all
+/// positive integers from 1 to n
+fn factorial_iterative(n) {
+  let result = 1;
+  while n > 0 {
+    result = result * n;
+    n = n - 1;
+  };
+  // no need to use `return`
+  result
+};
+
+/// Same as above but using recursion
+fn factorial_recursive(n) {
+  if n <= 0 { 1 }
+  else { n * factorial_recursive(n - 1) }
+};
+
+let result_iterative = factorial_iterative(5);
+let result_recursive = factorial_recursive(5);
+```
+
+## Anonymout functions
+Functions can be created with no name and not necessarily assigned to a variable.
+```rust
+// Assign anonymous function to a variable
+let sum = |x, y| { x + y };
+// But maybe not. Just print 7
+println(|x| { x + 1 }(sum(5 + 1)))
+```
+
+
 
 
