@@ -95,8 +95,8 @@ println(|x| { x + 1 }(sum(5 + 1)))
 Classes behaviour in Epilang is mostly inspired by Java, while the syntax is quite different. Only one constructor is allowed.
 ```rust
 class MyClass {
-  let field1;
-  let field2;
+  let field1
+  let field2
   
   // Optional constructor
   fn self(field1, field2) {
